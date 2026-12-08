@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1b27"/>
+      <stop offset="1" stop-color="#07070c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.56" r="0.55">
+      <stop offset="0" stop-color="#ff1a35" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#ff1a35" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ff1a35" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx="0.34" cy="0.28" r="0.85">
+      <stop offset="0" stop-color="#ff8a95"/>
+      <stop offset="0.38" stop-color="#ff2c46"/>
+      <stop offset="0.78" stop-color="#c50f27"/>
+      <stop offset="1" stop-color="#7d0716"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd0d5"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ff7482"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#ff1a35" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="64" y="64" width="896" height="896" rx="210"/></clipPath>
+    <clipPath id="front"><rect x="0" y="512" width="1024" height="512"/></clipPath>
+    <clipPath id="ball"><circle cx="512" cy="512" r="232"/></clipPath>
+  </defs>
+
+  <!-- kafel -->
+  <rect x="64" y="64" width="896" height="896" rx="210" fill="url(#bg)"/>
+  <g clip-path="url(#tile)">
+    <rect x="64" y="64" width="896" height="896" fill="url(#glow)"/>
+    <!-- gwiazdy -->
+    <g fill="#ffffff">
+      <circle cx="236" cy="286" r="7" opacity="0.55"/>
+      <circle cx="812" cy="676" r="6" opacity="0.45"/>
+      <circle cx="318" cy="792" r="5" opacity="0.4"/>
+      <circle cx="720" cy="214" r="5" opacity="0.5"/>
+      <circle cx="186" cy="560" r="4" opacity="0.35"/>
+    </g>
+    <path d="M770 236c6 34 14 42 48 48-34 6-42 14-48 48-6-34-14-42-48-48 34-6 42-14 48-48z" fill="#ffffff"/>
+    <path d="M262 664c4 20 8 24 28 28-20 4-24 8-28 28-4-20-8-24-28-28 20-4 24-8 28-28z" fill="#ffd0d5" opacity="0.85"/>
+
+    <!-- planeta z pierścieniem -->
+    <g transform="rotate(-20 512 512)">
+      <ellipse cx="512" cy="512" rx="392" ry="112" fill="none" stroke="url(#ring)" stroke-width="40" opacity="0.5"/>
+      <circle cx="512" cy="512" r="232" fill="url(#planet)"/>
+      <g clip-path="url(#ball)" fill="none" stroke="#7d0716" stroke-opacity="0.35" stroke-width="26">
+        <path d="M250 430q262 70 524 0"/>
+        <path d="M250 600q262 74 524 0"/>
+      </g>
+      <g clip-path="url(#front)">
+        <g clip-path="url(#ball)"><ellipse cx="512" cy="512" rx="392" ry="112" fill="none" stroke="#5c0510" stroke-opacity="0.75" stroke-width="76"/></g>
+        <ellipse cx="512" cy="512" rx="392" ry="112" fill="none" stroke="url(#ring)" stroke-width="40"/>
+      </g>
+      <circle cx="878" cy="470" r="26" fill="#ffffff"/>
+    </g>
+  </g>
+  <rect x="67" y="67" width="890" height="890" rx="207" fill="none" stroke="url(#edge)" stroke-width="6"/>
+</svg>
