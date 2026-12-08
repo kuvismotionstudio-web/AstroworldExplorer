@@ -28,6 +28,7 @@ Wymagania: Windows 10 lub 11 (64-bit).
 - Karty, historia, okruszki ścieżki i paleta poleceń (`Ctrl+K`)
 - **Dwa panele obok siebie** (`Ctrl+\`) z kopiowaniem i przenoszeniem między nimi
 - Widok listy i kafelków z miniaturami zdjęć i wideo
+- Rozmiary folderów liczone w tle i pokazywane od razu w liście
 - Błyskawiczne filtrowanie i wyszukiwanie w podfolderach
 - Ekran Start z dyskami, ulubionymi folderami i ostatnio otwieranymi plikami
 
@@ -40,16 +41,19 @@ Wymagania: Windows 10 lub 11 (64-bit).
 **Narzędzia**
 - **Analiza miejsca na dysku** — mapa pokazująca, co zajmuje najwięcej
 - **Wyszukiwarka duplikatów** porównująca zawartość plików
-- **Archiwa jak foldery** — ZIP, 7z, RAR i TAR otwierasz bez rozpakowywania
+- **Porządki** — raport, co można usunąć: największe pliki, dawno nie zmieniane, stare pobrane instalatory, puste foldery i pliki tymczasowe
+- **Porównanie i synchronizacja folderów** — widzisz, czym różnią się dwa foldery, i wyrównujesz je w jedną albo obie strony
+- **Archiwa jak foldery** — ZIP, 7z, RAR i TAR otwierasz bez rozpakowywania, także te chronione hasłem
 - **Edytor tekstu** z kolorowaniem składni (`F4`)
 - **Obróbka zdjęć** — zbiorcza zmiana rozmiaru, konwersja JPG / PNG / WebP i obrót (`Ctrl+Shift+I`)
 - Wbudowany podgląd zdjęć, wideo i muzyki z korektorem dźwięku
 - Podgląd PDF, kodu z kolorowaniem składni i sformatowanego Markdown pod `Spacją`
-- Pakowanie do ZIP, sumy kontrolne, właściwości, terminal w bieżącym folderze
+- Pakowanie do ZIP i 7z z wyborem kompresji i hasłem (AES-256), wypakowywanie wybranych plików
+- Sumy kontrolne, właściwości, terminal w bieżącym folderze
 
 **Wygląd**
 - Pięć motywów (w tym jasny i AMOLED) i dowolny kolor akcentu
-- Płynne animacje, które można wyłączyć jednym przełącznikiem
+- Płynne animacje i efekty świetlne (gwiazdy w tle, światło za kursorem), które można wyłączyć jednym przełącznikiem
 - **Własne skróty klawiszowe** — każdy skrót zmienisz w ustawieniach
 
 ## Najważniejsze skróty
