@@ -42,12 +42,15 @@ Wymagania: Windows 10 lub 11 (64-bit).
 - **Wyszukiwarka duplikatów** porównująca zawartość plików
 - **Archiwa jak foldery** — ZIP, 7z, RAR i TAR otwierasz bez rozpakowywania
 - **Edytor tekstu** z kolorowaniem składni (`F4`)
+- **Obróbka zdjęć** — zbiorcza zmiana rozmiaru, konwersja JPG / PNG / WebP i obrót (`Ctrl+Shift+I`)
 - Wbudowany podgląd zdjęć, wideo i muzyki z korektorem dźwięku
+- Podgląd PDF, kodu z kolorowaniem składni i sformatowanego Markdown pod `Spacją`
 - Pakowanie do ZIP, sumy kontrolne, właściwości, terminal w bieżącym folderze
 
 **Wygląd**
 - Pięć motywów (w tym jasny i AMOLED) i dowolny kolor akcentu
 - Płynne animacje, które można wyłączyć jednym przełącznikiem
+- **Własne skróty klawiszowe** — każdy skrót zmienisz w ustawieniach
 
 ## Najważniejsze skróty
 
@@ -65,7 +68,7 @@ Wymagania: Windows 10 lub 11 (64-bit).
 | `F4` | Edytuj plik tekstowy |
 | `Ctrl+,` | Ustawienia |
 
-Pełna lista jest w aplikacji pod `F1`.
+Pełna lista jest w aplikacji pod `F1` — tam też każdy skrót zmienisz na własny.
 
 ---
 
