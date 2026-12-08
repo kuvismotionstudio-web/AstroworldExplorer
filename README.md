@@ -7,7 +7,7 @@
 <p align="center">Nowoczesny eksplorator plików dla Windows — szybki, płynny i pełen funkcji, których brakuje w systemowym Eksploratorze.</p>
 
 <p align="center">
-  <a href="https://github.com/kuvismotionstudio-web/AstroworldExplorer/releases/latest"><b>⬇ Pobierz najnowszą wersję</b></a>
+  <a href="https://github.com/kuvismotionstudio-web/AstroworldExplorer/releases/latest"><b>⬇ Pobierz najnowszą wersję</b></a> · <a href="https://kuvismotionstudio-web.github.io/AstroworldExplorer/"><b>Strona projektu</b></a>
 </p>
 
 ---
@@ -31,9 +31,12 @@ Wymagania: Windows 10 lub 11 (64-bit).
 - Rozmiary folderów liczone w tle i pokazywane od razu w liście
 - Błyskawiczne filtrowanie i wyszukiwanie w podfolderach
 - Ekran Start z dyskami, ulubionymi folderami i ostatnio otwieranymi plikami
+- **Podgląd po najechaniu** — przytrzymaj kursor nad zdjęciem lub filmem, aby zobaczyć powiększenie
+- **Pasek akcji zaznaczenia** — po zaznaczeniu kilku plików najczęstsze działania pojawiają się pod ręką
 
 **Porządkowanie**
 - **Kolorowe etykiety** plików i folderów z szybkim dostępem z paska bocznego
+- **Notatki do plików** — krótka notatka przypięta do pliku lub folderu, widoczna w liście i w podglądzie
 - Seryjna zmiana nazw ze wzorcami i numeracją
 - Cofanie operacji (`Ctrl+Z`), kosz, duplikowanie, przeciągnij i upuść
 - Kopiowanie i przenoszenie z paskiem postępu, prędkością i możliwością anulowania
@@ -42,6 +45,10 @@ Wymagania: Windows 10 lub 11 (64-bit).
 - **Analiza miejsca na dysku** — mapa pokazująca, co zajmuje najwięcej
 - **Wyszukiwarka duplikatów** porównująca zawartość plików
 - **Porządki** — raport, co można usunąć: największe pliki, dawno nie zmieniane, stare pobrane instalatory, puste foldery i pliki tymczasowe
+- Przypomnienie na ekranie Start, gdy zbierze się sporo starych instalatorów i plików tymczasowych
+- **Sejf na hasło** — zaszyfrowany plik (AES-256), który w aplikacji otwiera się jak zwykły folder; bez hasła nie widać nawet nazw plików
+- **Wyślij na telefon** — skanujesz kod QR i pobierasz pliki przez domowe Wi‑Fi, bez kabla i bez chmury
+- **Zamień na…** — zdjęcia do JPG, PNG, WebP lub PDF jednym kliknięciem; łączenie i dzielenie PDF-ów
 - **Porównanie i synchronizacja folderów** — widzisz, czym różnią się dwa foldery, i wyrównujesz je w jedną albo obie strony
 - **Archiwa jak foldery** — ZIP, 7z, RAR i TAR otwierasz bez rozpakowywania, także te chronione hasłem
 - **Edytor tekstu** z kolorowaniem składni (`F4`)

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Astroworld Explorer — nowoczesny eksplorator plików dla Windows</title>
-<meta name="description" content="Szybki, płynny eksplorator plików dla Windows: karty, dwa panele, archiwa jak foldery, analiza dysku, wyszukiwarka duplikatów, porządki i pięć motywów. Za darmo.">
+<meta name="description" content="Szybki, płynny eksplorator plików dla Windows: karty, dwa panele, archiwa jak foldery, sejf na hasło, wysyłanie plików na telefon, analiza dysku, porządki i pięć motywów. Za darmo.">
 <meta property="og:title" content="Astroworld Explorer">
 <meta property="og:description" content="Nowoczesny eksplorator plików dla Windows — szybki, płynny i pełen funkcji, których brakuje w systemowym Eksploratorze.">
 <meta property="og:image" content="https://kuvismotionstudio-web.github.io/AstroworldExplorer/img/grid.png">
@@ -86,7 +86,7 @@ h2 { margin: 10px 0 12px; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.12
 kbd { font: 600 12px/1 "Segoe UI", system-ui, sans-serif; padding: 4px 7px; border-radius: 6px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); color: var(--text); white-space: nowrap; }
 
 .soon { margin-top: 38px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-.soon div { padding: 16px 18px; border-radius: 14px; border: 1px dashed rgba(255,255,255,0.16); background: rgba(255,255,255,0.02); }
+.soon div { padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(var(--acc-rgb), 0.28); background: linear-gradient(135deg, rgba(var(--acc-rgb), 0.1), rgba(255,255,255,0.02)); }
 .soon b { display: block; font-size: 15px; margin-bottom: 3px; }
 .soon span { font-size: 13.5px; color: var(--dim); line-height: 1.45; display: block; }
 
@@ -123,7 +123,7 @@ footer a:hover { color: var(--text); }
 <header>
   <div class="wrap nav">
     <a class="brand" href="#"><img src="img/icon.png" alt="">ASTROWORLD</a>
-    <nav><a href="#funkcje">Funkcje</a><a href="#z-bliska">Z bliska</a><a href="#wkrotce">Wkrótce</a><a href="#instalacja">Instalacja</a></nav>
+    <nav><a href="#funkcje">Funkcje</a><a href="#z-bliska">Z bliska</a><a href="#nowosci">Nowości</a><a href="#instalacja">Instalacja</a></nav>
     <a class="btn sm" data-dl href="https://github.com/kuvismotionstudio-web/AstroworldExplorer/releases/latest">Pobierz</a>
   </div>
 </header>
@@ -185,8 +185,8 @@ footer a:hover { color: var(--text); }
   </div>
 </section>
 
-<section id="wkrotce" class="wrap">
-  <div class="center rv"><div class="kick">Wkrótce</div><h2>Co pojawi się w kolejnej wersji</h2><p class="sub">Te funkcje są już gotowe i czekają na wydanie. Aplikacja zaktualizuje się sama.</p></div>
+<section id="nowosci" class="wrap">
+  <div class="center rv"><div class="kick">Nowość w 1.3</div><h2>Co doszło w najnowszej wersji</h2><p class="sub">Masz już aplikację? Zaktualizuje się sama przy następnym uruchomieniu.</p></div>
   <div class="soon rv">
     <div><b>Sejf na hasło</b><span>Zaszyfrowany folder, który w aplikacji otwiera się jak zwykły, a na dysku jest jednym nieczytelnym plikiem.</span></div>
     <div><b>Wyślij na telefon</b><span>Skanujesz kod QR i pobierasz pliki przez domowe Wi‑Fi — bez kabla i bez chmury.</span></div>
